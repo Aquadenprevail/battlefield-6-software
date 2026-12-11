@@ -1,0 +1,16 @@
+{
+  "build": "j4cc-174038",
+  "stack": [
+    "php",
+    "go",
+    "csharp",
+    "lua"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 957,
+  "rev": "v6ag-f497"
+}
